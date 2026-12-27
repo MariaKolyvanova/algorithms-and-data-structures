@@ -16,6 +16,7 @@
 - `P14_LongestCommonPrefix` — Longest Common Prefix
 - `P26_RemoveDuplicatesFromSortedArray` — Remove Duplicates from Sorted Array
 - `P27_RemoveElement` — Remove Element
+- `P88_MergeSortedArray` — Merge Sorted Array
 - `P3760_MaximumSubstringsWithDistinctStart` — Maximum Substrings With Distinct Start
 
 **Строки**
